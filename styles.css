@@ -1,0 +1,16 @@
+* { box-sizing: border-box; font-family: Inter, system-ui, -apple-system, sans-serif; }
+body { margin: 0; background: #0f172a; color: #e2e8f0; }
+.container { max-width: 720px; margin: 40px auto; padding: 0 16px; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+h1 { margin: 0 0 6px; font-size: 1.6rem; }
+.muted { color: #94a3b8; font-size: 0.9rem; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+input, textarea { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; }
+button { padding: 10px 14px; border-radius: 8px; border: none; background: #6366f1; color: white; font-weight: 600; cursor: pointer; }
+button:hover { background: #4f46e5; }
+button.secondary { background: #334155; }
+button.danger { background: #dc2626; }
+.todo { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 14px; border: 1px solid #334155; border-radius: 10px; margin-top: 10px; background: #0f172a; }
+.todo.done .title { text-decoration: line-through; color: #64748b; }
+.error { background: #450a0a; border: 1px solid #dc2626; color: #fecaca; padding: 10px 12px; border-radius: 8px; margin-bottom: 12px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
